@@ -477,3 +477,132 @@ a[href^="mailto:"],
         transform: none !important;
     }
 }
+
+/* Identidad visual STCM — migración de diseño, sin cambios de navegación. */
+:root { --stcm-teal: #00818D; --stcm-bronze: #B94706; }
+.site-header {
+    background: radial-gradient(ellipse at 89% 75%, rgba(0,140,157,.22), transparent 27%),
+        linear-gradient(105deg, #031E30, #042B40 55%, #05354A);
+    box-shadow: 0 4px 18px rgba(3,30,48,.16);
+}
+.site-header-inner {
+    min-height: 96px; max-width: 1800px; margin: auto;
+    padding: 0 clamp(20px, 2.8vw, 50px); align-items: center;
+}
+.site-header .site-brand {
+    flex: 0 0 auto; width: auto; min-height: 92px; padding: 0;
+    flex-direction: row; gap: 16px; background: transparent; white-space: nowrap;
+}
+.site-header .site-brand::after { display: none; }
+.site-brand-primary { gap: 8px; }
+.site-brand-primary img {
+    content: url("../images/brand/STCM_isotipo.svg");
+    width: 39px; height: 39px;
+}
+.site-brand-name {
+    color: white; font-family: Montserrat, Arial, sans-serif;
+    font-size: 32px; font-weight: 700; letter-spacing: -.8px;
+}
+.site-brand-tagline {
+    color: #fff; font-family: Montserrat, Arial, sans-serif;
+    font-size: 10.3px; font-weight: 500; line-height: 1.5;
+    text-align: left; letter-spacing: .05px; margin: 0;
+    padding-left: 15px; border-left: 1px solid rgba(255,255,255,.28);
+}
+.site-navigation { padding: 0 0 0 24px; }
+.site-navigation .navbar-nav { gap: clamp(10px, 1.4vw, 23px); }
+.site-navigation .nav-link {
+    font-size: 13.5px; font-weight: 600; line-height: 1.35;
+    padding: 15px 0; color: #fff !important;
+}
+.site-navigation .nav-link.active, .site-navigation .nav-link:hover { color: #FFB078 !important; }
+.site-navigation .nav-link[href="contact.html"]:last-child, .site-navigation .site-quote-button {
+    background: linear-gradient(110deg, #AF4108, #C35610);
+    color: white !important; padding: 12px 17px; border-radius: 3px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.14);
+}
+.site-navigation .nav-link[href="contact.html"]:last-child:hover { background: #9E3A07; }
+.btn-primary { background: linear-gradient(110deg, #B94706, #C65A0E) !important; border-color: #B94706 !important; }
+.btn-primary:hover { background: #9E3A07 !important; }
+.text-primary { color: var(--stcm-bronze) !important; }
+.bg-dark { background-color: #031E30 !important; }
+.page-header { background: linear-gradient(90deg, rgba(4,43,64,.98), rgba(4,43,64,.2)), url(../images/shared/carousel-2.jpg) center center / cover no-repeat; }
+@media (min-width: 1500px) {
+    .site-header {
+        background: url("../images/brand/STCM_cinta_transparente.svg") right bottom / 200px auto no-repeat,
+            radial-gradient(ellipse at 89% 75%, rgba(0,140,157,.28), transparent 24%),
+            linear-gradient(105deg, #031E30, #042B40 55%, #05354A);
+    }
+    .site-header-inner { padding-right: 205px; }
+}
+@media (min-width: 1250px) and (max-width: 1499px) {
+    .site-header { background: url("../images/brand/STCM_cinta_transparente.svg") right bottom / 110px auto no-repeat,
+        radial-gradient(ellipse at 94% 75%, rgba(0,140,157,.25), transparent 25%),
+        linear-gradient(105deg, #031E30, #042B40 55%, #05354A); }
+    .site-header-inner { padding-right: 105px; padding-left: 24px; }
+    .site-brand-name { font-size: 28px; }
+    .site-brand-tagline { font-size: 9.5px; padding-left: 11px; }
+    .site-header .site-brand { gap: 11px; }
+    .site-navigation { padding-left: 16px; }
+    .site-navigation .navbar-nav { gap: 13px; }
+    .site-navigation .nav-link { font-size: 12.8px; }
+}
+@media (max-width: 1249.98px) {
+    .site-header-inner { min-height: 82px; padding-inline: 22px; }
+    .site-header .site-brand { min-height: 82px; }
+    .site-header .site-menu-toggle { display: block !important; margin: 0 0 0 auto; background: #EAF3F7; }
+    .site-header .site-navigation { flex-basis: 100%; width: 100%; padding: 10px 0 18px; background: transparent; border-top: 1px solid #ffffff30; }
+    .site-header .site-navigation.collapse:not(.show) { display: none !important; }
+    .site-header .site-navigation.collapse.show { display: block !important; }
+    .site-header .site-navigation .navbar-nav { flex-direction: column; gap: 4px; align-items: stretch; }
+    .site-header .site-navigation .nav-link { width: 100%; padding: 11px 16px; text-align: left; font-size: 15px; }
+}
+@media (max-width: 575.98px) {
+    .site-header-inner { min-height: 74px; padding-inline: 12px; }
+    .site-header .site-brand { min-height: 74px; gap: 9px; flex: 0 1 auto; width: auto; }
+    .site-brand-primary { gap: 5px; }
+    .site-brand-primary img { width: 29px; height: 29px; }
+    .site-brand-name { font-size: 24px; }
+    .site-brand-tagline { font-size: 8.4px; padding-left: 9px; line-height: 1.4; }
+    .site-header .site-menu-toggle { padding: 5px 6px; }
+}
+@media (max-width: 359.98px) {
+    .site-brand-name { font-size: 21px; }
+    .site-brand-tagline { font-size: 7.6px; }
+    .site-brand-primary img { width: 25px; height: 25px; }
+    .site-header .site-brand { gap: 6px; }
+}
+
+/* Portada: imagen seleccionada en el repositorio personal, textos corporativos intactos. */
+#header-carousel .carousel-item { height: clamp(475px, 37vw, 620px); min-height: 0; }
+#header-carousel .carousel-item > img { position: absolute; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+#header-carousel .carousel-item::after { background: none; }
+#header-carousel .carousel-caption {
+    padding: 42px clamp(62px, 7vw, 120px); align-items: center;
+    background: linear-gradient(90deg, rgba(3,30,48,.97), rgba(4,43,64,.87) 43%, rgba(4,43,64,.08) 100%);
+}
+#header-carousel .hero-salas-limpias .carousel-caption {
+    background: linear-gradient(90deg, #EAF3F7 0%, rgba(234,243,247,.97) 21%, rgba(234,243,247,.92) 35%, rgba(234,243,247,.58) 49%, rgba(234,243,247,.07) 72%);
+}
+#header-carousel .carousel-caption .container { max-width: none; padding: 0; }
+#header-carousel .carousel-caption .row { justify-content: flex-start !important; margin: 0; }
+#header-carousel .carousel-caption .col-lg-10 { width: min(100%, 675px); padding: 0; }
+#header-carousel .carousel-caption h1.display-3 { font-size: clamp(34px, 3.4vw, 51px); line-height: 1.13; margin-bottom: 20px !important; }
+#header-carousel .carousel-caption p.text-uppercase { font-size: 14px; letter-spacing: 1.5px; color: #FFB078 !important; margin-bottom: 18px; }
+#header-carousel .carousel-caption p:not(.text-uppercase) { font-size: 18px; line-height: 1.65; max-width: 590px !important; margin-bottom: 25px !important; }
+#header-carousel .hero-salas-limpias .carousel-caption h1, #header-carousel .hero-salas-limpias .carousel-caption p:not(.text-uppercase) { color: #042B40 !important; }
+#header-carousel .hero-salas-limpias .carousel-caption p.text-uppercase { color: #006D79 !important; }
+#header-carousel .carousel-caption .btn { padding: 12px 25px !important; font-size: 15px; border-radius: 3px; }
+#header-carousel .carousel-control-prev, #header-carousel .carousel-control-next { width: 50px; }
+#header-carousel .carousel-control-prev-icon, #header-carousel .carousel-control-next-icon { width: 35px; height: 35px; background-color: #042B40; border: 9px solid #042B40; }
+@media (max-width: 767.98px) {
+    #header-carousel .carousel-item { height: auto; min-height: 630px; }
+    #header-carousel .carousel-caption { position: relative; min-height: 630px; padding: 215px 40px 38px; align-items: end; }
+    #header-carousel .hero-salas-limpias .carousel-caption { background: linear-gradient(180deg, transparent 0%, rgba(234,243,247,.1) 16%, #EAF3F7 43%, #EAF3F7 100%); }
+    #header-carousel .carousel-item:not(.hero-salas-limpias) .carousel-caption { background: linear-gradient(180deg, transparent, #042B40 43%); }
+    #header-carousel .carousel-item > img { object-position: 67% top; height: 300px; }
+    #header-carousel .carousel-caption h1.display-3 { font-size: clamp(25px, 6.4vw, 34px); line-height: 1.18; }
+    #header-carousel .carousel-caption p.text-uppercase { font-size: 11.5px; letter-spacing: .8px; }
+    #header-carousel .carousel-caption p:not(.text-uppercase) { font-size: 15px; line-height: 1.55; }
+    #header-carousel .carousel-control-prev, #header-carousel .carousel-control-next { top: 110px; width: 36px; }
+}
