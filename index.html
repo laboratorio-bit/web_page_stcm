@@ -37,6 +37,8 @@
     <!-- Adaptación responsive compartida -->
     <link href="assets/css/responsive.css?v=20261223-isotipo" rel="stylesheet">
 
+    <!-- Saludo de Navidad 2026: estilos aislados de la portada -->
+    <link href="assets/navidad-2026/saludo.css?v=20261223" rel="stylesheet">
 </head>
 
 <body>
@@ -428,6 +430,16 @@
 
     <!-- Comportamiento compartido del sitio -->
     <script src="assets/js/main.js"></script>
+    <!-- Saludo navideño opcional; el contenido del sitio permanece disponible. -->
+    <button id="stcm-holiday-reopen" class="stcm-holiday-reopen" type="button" hidden><span aria-hidden="true">✦</span> Saludo navideño</button>
+    <dialog id="stcm-holiday" class="stcm-holiday-dialog" aria-labelledby="stcm-holiday-title">
+        <div class="stcm-holiday-top">
+            <strong id="stcm-holiday-title">Saludo de Navidad · STCM</strong>
+            <button id="stcm-holiday-dismiss" class="stcm-holiday-dismiss" type="button" aria-label="Omitir saludo y continuar al sitio web">Omitir saludo <span aria-hidden="true">×</span></button>
+        </div>
+        <iframe id="stcm-holiday-game" class="stcm-holiday-frame" title="Dinámica navideña de STCM" allow="autoplay; fullscreen"></iframe>
+    </dialog>
+    <script src="assets/navidad-2026/saludo.js?v=20261223" defer></script>
 </body>
 
 </html>
