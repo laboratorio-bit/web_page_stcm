@@ -496,7 +496,7 @@ a[href^="mailto:"],
 .site-header .site-brand::after { display: none; }
 .site-brand-primary { gap: 8px; }
 .site-brand-primary img {
-    content: url("../images/brand/STCM_isotipo.svg");
+    content: url("../images/brand/STCM_isotipo_oficial_20261223.svg");
     width: 39px; height: 39px;
 }
 .site-brand-name {
